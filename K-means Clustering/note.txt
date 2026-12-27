@@ -1,0 +1,30 @@
+What is clustering ?
+   - It is an Unsupervised learning technique and goups the similar patterns.
+    Example: 
+    Customer-Segmentation
+    Recommendation system
+        -Product
+        -Movie
+        -Food
+
+Kmeans:
+k -> no. of clusters
+means -> average
+
+what is Kmeans clustering ?
+    - It is an Unsupervised learning algorithm which comes under clustering and groups 
+    the similarity pattern by using distance formula(Eulidean).
+
+How it works?
+dataset:
+Age  |   Exp  |   sal         
+21   |    0   |  15000
+25   |    2   |  25000
+56   |    20  |  300000
+30   |    5   |  100000
+35   |    14  |  200000
+
+k => 2 
+centroied -
+c1 - (25, 2, 25000)
+c2 - (35, 14, 200000)
